@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#container {
+  width: 150px;
+  height: 200px;
+  background: #13191b;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#title {
+  color: wheat;
+  font-size: 24px;
+  text-align: center;
+  padding: 20px;
+}
+
+#btn {
+  padding: 10px 20px;
+  text-align: center;
+  background: whitesmoke;
+  color: darkred;
+  font-size: 18px;
+  border: none;
+}
+
+#btn:hover {
+  cursor: pointer;
+}
+#btn:active {
+  background-color: rgb(72, 74, 78);
+  color: white;
+}
